@@ -19,3 +19,7 @@ curl -H 'content-type: application/json' -H "Authorization: Bearer $ACCESS_TOKEN
 
 subscription
 --
+
+```bash
+curl -H 'content-type: application/json' -H "Authorization: Bearer $ACCESS_TOKEN" https://pubsub.googleapis.com/v1/projects/$PROJECT/topics/$TOPIC/subscriptions
+```
